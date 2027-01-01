@@ -3,18 +3,18 @@
     "btc": {
       "name": "Bitcoin",
       "symbol": "BTC",
-      "current_price": 51155,
+      "current_price": 49098,
       "timeframes": {
         "yearly": {
           "upside": [
             {
               "price": 55000.0,
-              "probability": 5.2,
+              "probability": 0.2,
               "type": "up"
             },
             {
               "price": 60000.0,
-              "probability": 0.5,
+              "probability": 0.1,
               "type": "up"
             },
             {
@@ -200,175 +200,14 @@
               "type": "down"
             }
           ],
-          "expected_high": 141990.0,
+          "expected_high": 139965.0,
           "expected_low": 44965.0,
-          "period": "2026",
+          "period": "2027",
           "event_title": "What price will Bitcoin hit in 2026?",
           "event_slug": "what-price-will-bitcoin-hit-before-2027",
           "end_date": "2027-01-01T05:00:00Z"
         },
-        "monthly": {
-          "upside": [
-            {
-              "price": 45000.0,
-              "probability": 100.0,
-              "type": "up"
-            },
-            {
-              "price": 47500.0,
-              "probability": 100.0,
-              "type": "up"
-            },
-            {
-              "price": 50000.0,
-              "probability": 100.0,
-              "type": "up"
-            },
-            {
-              "price": 52500.0,
-              "probability": 38.8,
-              "type": "up"
-            },
-            {
-              "price": 55000.0,
-              "probability": 5.2,
-              "type": "up"
-            },
-            {
-              "price": 57500.0,
-              "probability": 0.9,
-              "type": "up"
-            },
-            {
-              "price": 60000.0,
-              "probability": 0.7,
-              "type": "up"
-            },
-            {
-              "price": 62500.0,
-              "probability": 0.2,
-              "type": "up"
-            },
-            {
-              "price": 65000.0,
-              "probability": 0.2,
-              "type": "up"
-            },
-            {
-              "price": 67500.0,
-              "probability": 0.1,
-              "type": "up"
-            },
-            {
-              "price": 70000.0,
-              "probability": 0.2,
-              "type": "up"
-            },
-            {
-              "price": 72500.0,
-              "probability": 0.2,
-              "type": "up"
-            },
-            {
-              "price": 75000.0,
-              "probability": 0.1,
-              "type": "up"
-            },
-            {
-              "price": 77500.0,
-              "probability": 0.1,
-              "type": "up"
-            },
-            {
-              "price": 80000.0,
-              "probability": 0.1,
-              "type": "up"
-            },
-            {
-              "price": 82500.0,
-              "probability": 0.1,
-              "type": "up"
-            },
-            {
-              "price": 100000.0,
-              "probability": 0.1,
-              "type": "up"
-            }
-          ],
-          "downside": [
-            {
-              "price": 30000.0,
-              "probability": 0.1,
-              "type": "down"
-            },
-            {
-              "price": 32500.0,
-              "probability": 0.2,
-              "type": "down"
-            },
-            {
-              "price": 35000.0,
-              "probability": 0.2,
-              "type": "down"
-            },
-            {
-              "price": 37500.0,
-              "probability": 0.2,
-              "type": "down"
-            },
-            {
-              "price": 40000.0,
-              "probability": 0.3,
-              "type": "down"
-            },
-            {
-              "price": 42500.0,
-              "probability": 100.0,
-              "type": "down"
-            },
-            {
-              "price": 45000.0,
-              "probability": 100.0,
-              "type": "down"
-            },
-            {
-              "price": 47500.0,
-              "probability": 100.0,
-              "type": "down"
-            },
-            {
-              "price": 50000.0,
-              "probability": 100.0,
-              "type": "down"
-            },
-            {
-              "price": 52500.0,
-              "probability": 100.0,
-              "type": "down"
-            },
-            {
-              "price": 55000.0,
-              "probability": 100.0,
-              "type": "down"
-            },
-            {
-              "price": 57500.0,
-              "probability": 100.0,
-              "type": "down"
-            },
-            {
-              "price": 60000.0,
-              "probability": 100.0,
-              "type": "down"
-            }
-          ],
-          "expected_high": 51258.0,
-          "expected_low": 42475.0,
-          "period": "December 2026",
-          "event_title": "What price will Bitcoin hit in December?",
-          "event_slug": "what-price-will-bitcoin-hit-in-december-2026",
-          "end_date": "2027-01-01T05:00:00Z"
-        },
+        "monthly": null,
         "daily": {
           "upside": [
             {
@@ -430,17 +269,17 @@
           "downside": [],
           "expected_high": 86000.0,
           "expected_low": null,
-          "period": "December 31, 2026",
-          "event_title": "Bitcoin above ___ on December 31?",
-          "event_slug": "bitcoin-above-on-december-31",
-          "end_date": "2025-12-31T17:00:00Z"
+          "period": "January 01, 2027",
+          "event_title": "Bitcoin above ___ on January 1?",
+          "event_slug": "bitcoin-above-on-january-1",
+          "end_date": "2026-01-01T17:00:00Z"
         }
       }
     },
     "eth": {
       "name": "Ethereum",
       "symbol": "ETH",
-      "current_price": 1643.29,
+      "current_price": 1588.17,
       "timeframes": {
         "yearly": {
           "upside": [
@@ -548,7 +387,7 @@
             },
             {
               "price": 800.0,
-              "probability": 0.2,
+              "probability": 0.1,
               "type": "down"
             },
             {
@@ -588,139 +427,13 @@
             }
           ],
           "expected_high": 2757.0,
-          "expected_low": 1250.0,
-          "period": "2026",
+          "expected_low": 1249.0,
+          "period": "2027",
           "event_title": "What price will Ethereum hit in 2026?",
           "event_slug": "what-price-will-ethereum-hit-before-2027",
           "end_date": "2027-01-01T05:00:00Z"
         },
-        "monthly": {
-          "upside": [
-            {
-              "price": 1400.0,
-              "probability": 100.0,
-              "type": "up"
-            },
-            {
-              "price": 1500.0,
-              "probability": 100.0,
-              "type": "up"
-            },
-            {
-              "price": 1600.0,
-              "probability": 100.0,
-              "type": "up"
-            },
-            {
-              "price": 1700.0,
-              "probability": 100.0,
-              "type": "up"
-            },
-            {
-              "price": 1800.0,
-              "probability": 2.8,
-              "type": "up"
-            },
-            {
-              "price": 1900.0,
-              "probability": 0.8,
-              "type": "up"
-            },
-            {
-              "price": 2000.0,
-              "probability": 0.4,
-              "type": "up"
-            },
-            {
-              "price": 2100.0,
-              "probability": 0.4,
-              "type": "up"
-            },
-            {
-              "price": 2200.0,
-              "probability": 0.1,
-              "type": "up"
-            },
-            {
-              "price": 2300.0,
-              "probability": 0.4,
-              "type": "up"
-            },
-            {
-              "price": 2400.0,
-              "probability": 0.1,
-              "type": "up"
-            },
-            {
-              "price": 2500.0,
-              "probability": 0.2,
-              "type": "up"
-            },
-            {
-              "price": 3000.0,
-              "probability": 0.1,
-              "type": "up"
-            }
-          ],
-          "downside": [
-            {
-              "price": 700.0,
-              "probability": 0.1,
-              "type": "down"
-            },
-            {
-              "price": 800.0,
-              "probability": 0.1,
-              "type": "down"
-            },
-            {
-              "price": 900.0,
-              "probability": 0.1,
-              "type": "down"
-            },
-            {
-              "price": 1000.0,
-              "probability": 0.1,
-              "type": "down"
-            },
-            {
-              "price": 1100.0,
-              "probability": 0.2,
-              "type": "down"
-            },
-            {
-              "price": 1200.0,
-              "probability": 0.2,
-              "type": "down"
-            },
-            {
-              "price": 1300.0,
-              "probability": 100.0,
-              "type": "down"
-            },
-            {
-              "price": 1400.0,
-              "probability": 100.0,
-              "type": "down"
-            },
-            {
-              "price": 1500.0,
-              "probability": 100.0,
-              "type": "down"
-            },
-            {
-              "price": 1600.0,
-              "probability": 100.0,
-              "type": "down"
-            }
-          ],
-          "expected_high": 1715.0,
-          "expected_low": 1299.0,
-          "period": "December 2026",
-          "event_title": "What price will Ethereum hit in December?",
-          "event_slug": "what-price-will-ethereum-hit-in-december-2026",
-          "end_date": "2027-01-01T05:00:00Z"
-        },
+        "monthly": null,
         "daily": {
           "upside": [
             {
@@ -782,17 +495,17 @@
           "downside": [],
           "expected_high": 2900.0,
           "expected_low": null,
-          "period": "December 31, 2026",
-          "event_title": "Ethereum above ___ on December 31?",
-          "event_slug": "ethereum-above-on-december-31",
-          "end_date": "2025-12-31T17:00:00Z"
+          "period": "January 01, 2027",
+          "event_title": "Ethereum above ___ on January 1?",
+          "event_slug": "ethereum-above-on-january-1",
+          "end_date": "2026-01-01T17:00:00Z"
         }
       }
     },
     "sol": {
       "name": "Solana",
       "symbol": "SOL",
-      "current_price": 61.15,
+      "current_price": 59.86,
       "timeframes": {
         "yearly": {
           "upside": [
@@ -895,12 +608,12 @@
             },
             {
               "price": 40.0,
-              "probability": 0.4,
+              "probability": 0.1,
               "type": "down"
             },
             {
               "price": 50.0,
-              "probability": 0.6,
+              "probability": 0.2,
               "type": "down"
             },
             {
@@ -941,181 +654,24 @@
           ],
           "expected_high": 140.0,
           "expected_low": 55.0,
-          "period": "2026",
+          "period": "2027",
           "event_title": "What price will Solana hit in 2026?",
           "event_slug": "what-price-will-solana-hit-before-2027",
           "end_date": "2027-01-01T05:00:00Z"
         },
-        "monthly": {
-          "upside": [
-            {
-              "price": 60.0,
-              "probability": 100.0,
-              "type": "up"
-            },
-            {
-              "price": 70.0,
-              "probability": 100.0,
-              "type": "up"
-            },
-            {
-              "price": 80.0,
-              "probability": 0.2,
-              "type": "up"
-            },
-            {
-              "price": 90.0,
-              "probability": 0.2,
-              "type": "up"
-            },
-            {
-              "price": 100.0,
-              "probability": 0.2,
-              "type": "up"
-            },
-            {
-              "price": 110.0,
-              "probability": 0.2,
-              "type": "up"
-            },
-            {
-              "price": 120.0,
-              "probability": 0.2,
-              "type": "up"
-            },
-            {
-              "price": 130.0,
-              "probability": 0.1,
-              "type": "up"
-            },
-            {
-              "price": 140.0,
-              "probability": 0.1,
-              "type": "up"
-            },
-            {
-              "price": 150.0,
-              "probability": 0.2,
-              "type": "up"
-            },
-            {
-              "price": 160.0,
-              "probability": 0.1,
-              "type": "up"
-            }
-          ],
-          "downside": [
-            {
-              "price": 10.0,
-              "probability": 0.1,
-              "type": "down"
-            },
-            {
-              "price": 20.0,
-              "probability": 0.4,
-              "type": "down"
-            },
-            {
-              "price": 30.0,
-              "probability": 0.1,
-              "type": "down"
-            },
-            {
-              "price": 40.0,
-              "probability": 0.3,
-              "type": "down"
-            },
-            {
-              "price": 50.0,
-              "probability": 0.7,
-              "type": "down"
-            },
-            {
-              "price": 60.0,
-              "probability": 100.0,
-              "type": "down"
-            },
-            {
-              "price": 70.0,
-              "probability": 100.0,
-              "type": "down"
-            }
-          ],
-          "expected_high": 70.0,
-          "expected_low": 60.0,
-          "period": "December 2026",
-          "event_title": "What price will Solana hit in December?",
-          "event_slug": "what-price-will-solana-hit-in-december-2026",
-          "end_date": "2027-01-01T05:00:00Z"
-        },
+        "monthly": null,
         "daily": {
-          "upside": [
-            {
-              "price": 70.0,
-              "probability": 100.0,
-              "type": "up"
-            },
-            {
-              "price": 80.0,
-              "probability": 100.0,
-              "type": "up"
-            },
-            {
-              "price": 90.0,
-              "probability": 100.0,
-              "type": "up"
-            },
-            {
-              "price": 100.0,
-              "probability": 100.0,
-              "type": "up"
-            },
-            {
-              "price": 110.0,
-              "probability": 100.0,
-              "type": "up"
-            },
-            {
-              "price": 120.0,
-              "probability": 100.0,
-              "type": "up"
-            },
-            {
-              "price": 130.0,
-              "probability": 0.0,
-              "type": "up"
-            },
-            {
-              "price": 140.0,
-              "probability": 0.0,
-              "type": "up"
-            },
-            {
-              "price": 150.0,
-              "probability": 0.0,
-              "type": "up"
-            },
-            {
-              "price": 160.0,
-              "probability": 0.0,
-              "type": "up"
-            },
-            {
-              "price": 170.0,
-              "probability": 0.0,
-              "type": "up"
-            }
-          ],
+          "upside": [],
           "downside": [],
-          "expected_high": 120.0,
+          "expected_high": null,
           "expected_low": null,
-          "period": "December 31, 2026",
-          "event_title": "Solana above ___ on December 31?",
-          "event_slug": "solana-above-on-december-31",
-          "end_date": "2025-12-31T17:00:00Z"
+          "period": "January 01, 2027",
+          "event_title": "Solana price on January 1?",
+          "event_slug": "solana-price-on-january-1",
+          "end_date": "2026-01-01T17:00:00Z"
         }
       }
     }
   },
-  "last_updated": "2026-12-31T04:39:28.732343Z"
+  "last_updated": "2027-01-01T04:54:39.698321Z"
 }
